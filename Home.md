@@ -45,7 +45,8 @@ Next Steps:
 
 ## High-Level Architecture
 
-<img width="1408" height="736" alt="image" src="https://github.com/user-attachments/assets/ed54bef0-cbd9-450e-bd01-da763c72a9fb" />
+<img width="1408" height="736" alt="image" src="https://github.com/user-attachments/assets/c4770b70-8b0e-46d1-be2b-6d58c81b1ffe" />
+
 
 
 ### Key Characteristics
