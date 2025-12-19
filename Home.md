@@ -21,6 +21,18 @@ Instead of hard-coding a workflow, the system delegates decision-making and orch
 - Producing a human-readable HTML report
 - Sending notifications when the workflow completes
 
+### The Core Idea: RSI(2) Mean Reversion Strategy
+
+The heart of the `sentinel-trade-bot` lies in its robust "RSI(2) Mean Reversion" trading strategy. This strategy is designed to identify short-term oversold conditions within a broader uptrend, signaling potential bounces. The bot meticulously scans for stocks that meet the following criteria:
+
+*   **Trend Filter: Price above 200-day Simple Moving Average (SMA)**
+    This fundamental filter ensures that we only consider assets that are in a long-term uptrend. Trading with the trend significantly increases the probability of successful mean-reversion trades, as the underlying momentum supports a bounce.
+*   **Momentum Trigger: 2-period Relative Strength Index (RSI) below 10**
+    The 2-period RSI is a highly sensitive momentum indicator. When it drops below 10, it indicates that a stock is significantly oversold in the very short term. This extreme oversold condition is the trigger for our mean-reversion setup, suggesting that the stock is likely to bounce back.
+
+Once a stock meets these criteria, the system generates a detailed HTML report and sends immediate alerts, empowering you to act swiftly on these opportunities.
+
+
 The goal of this project is **not trading performance**, but to show how **LLMs can act as autonomous coordinators** over tools, data sources, and side effects (email / SMS).
 
 ---
