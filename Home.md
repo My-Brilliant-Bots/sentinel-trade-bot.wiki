@@ -35,6 +35,11 @@ Once a stock meets these criteria, the system generates a detailed HTML report a
 
 The goal of this project is **not trading performance**, but to show how **LLMs can act as autonomous coordinators** over tools, data sources, and side effects (email / SMS).
 
+Next Steps:
+* Introduce RAG 
+* Introduce MCP
+* Introduce a Backtest Agent
+
 ---
 
 ## High-Level Architecture
