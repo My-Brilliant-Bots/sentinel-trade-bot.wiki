@@ -37,6 +37,7 @@ The goal of this project is **not trading performance**, but to show how **LLMs 
 
 Next Steps:
 * Introduce RAG 
+  *  [Vector Database Options](https://medium.com/@soumitsr/a-broke-b-chs-guide-to-tech-start-up-choosing-vector-database-cloud-serverless-prices-3c1ad4c29ce7)
 * Introduce MCP
 * Introduce a Backtest Agent
 * Research [LLM-as-a-Judge or Maker-Checker](https://www.evidentlyai.com/llm-guide/llm-as-a-judge) pattern
