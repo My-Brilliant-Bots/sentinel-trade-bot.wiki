@@ -45,16 +45,8 @@ Next Steps:
 
 ## High-Level Architecture
 
-```mermaid
-flowchart LR
-    A[stockAnalysisAgents.py] -->|Tool Calls| B[alphaVantageTool.py]
-    A -->|Tool Calls| C[notificationTool.py]
+<img width="1408" height="736" alt="image" src="https://github.com/user-attachments/assets/ed54bef0-cbd9-450e-bd01-da763c72a9fb" />
 
-    A --> D[AssistantAgent<br/>GPT-4.1]
-    D --> E[MultimodalWebSurfer<br/>TradingView]
-
-    D -->|HTML Report| C
-```
 
 ### Key Characteristics
 
