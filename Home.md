@@ -39,6 +39,7 @@ Next Steps:
 * Introduce RAG 
 * Introduce MCP
 * Introduce a Backtest Agent
+* Research [LLM-as-a-Judge or Maker-Checker](https://www.evidentlyai.com/llm-guide/llm-as-a-judge) pattern
 
 ---
 
